@@ -55,6 +55,8 @@ Transformation request example:
 
 Resize dimensions are exact, and crop coordinates are measured from the top-left. Only JPEG, PNG, and WebP are accepted as input or output formats.
 
+Project URL: https://roadmap.sh/projects/image-processing-service
+
 ## Tests
 
 ```powershell
